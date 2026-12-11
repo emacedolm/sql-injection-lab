@@ -1,5 +1,5 @@
 # sql-injection-lab
-Ssecurity lab exploring SQL Injection vulnerabilities, secure database queries and basic application security using Python, Flask and SQLite.
+Security lab exploring SQL Injection vulnerabilities, secure database queries and basic application security using Python, Flask and SQLite.
 
 ## About the project
 
